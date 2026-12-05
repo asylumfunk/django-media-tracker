@@ -2,6 +2,7 @@
 
 A starter Django project with Django REST Framework, SQLite, and Django admin.
 The media app is registered and ready for collection models.
+The locales app manages reference files for countries, languages, and scripts.
 
 ## Local development
 
@@ -61,6 +62,11 @@ running with debug mode off.
 
 Both targets honor `DJANGO_DATABASE_PATH`. The fixture can contain user data
 and password hashes and is kept out of source control.
+
+## Locale reference files
+
+See the [Locales app README](src/django_media_tracker/apps/locales/README.markdown)
+for reference data sync, country and script lookups, and BCP 47 support.
 
 ## Checks
 
